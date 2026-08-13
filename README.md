@@ -1,4 +1,4 @@
-# optim-pyomo-ortools
+# optim-pyomo-course
 
 Python exercises from the Udemy course [Optimization with Python: Solve Operations Research Problems](https://www.udemy.com/course/optimization-with-python-solve-operations-research-problems/).
 
